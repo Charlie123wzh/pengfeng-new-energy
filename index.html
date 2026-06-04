@@ -1,0 +1,1002 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>揭阳市朋锋新能源有限公司｜吴增昊｜分布式光伏项目服务</title>
+  <meta name="description" content="揭阳市朋锋新能源有限公司专注分布式光伏项目服务，提供屋顶租赁模式、户主自投模式、多品牌方案匹配、现场勘察、项目流程协助与后续运维建议。">
+  <meta name="keywords" content="揭阳光伏, 分布式光伏, 屋顶光伏, 屋顶租赁光伏, 户主自投光伏, 朋锋新能源, 吴增昊, 创维光伏, TCL光伏, 海尔光伏, 美的光伏, 华夏光伏, 阳光新能源">
+  <style>
+    :root {
+      --green: #00C853;
+      --blue: #1976D2;
+      --dark: #212121;
+      --muted: #666666;
+      --light: #F5F5F5;
+      --border: #E5E5E5;
+      --white: #FFFFFF;
+      --max: 1180px;
+      --radius: 8px;
+      --shadow: 0 18px 48px rgba(33, 33, 33, 0.06);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      margin: 0;
+      color: var(--dark);
+      background: var(--white);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", "PingFang SC", Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.75;
+      text-rendering: optimizeLegibility;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    p {
+      margin: 0;
+    }
+
+    ul {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(255, 255, 255, 0.96);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav {
+      width: min(var(--max), calc(100% - 40px));
+      margin: 0 auto;
+      min-height: 72px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      padding: 14px 0;
+    }
+
+    .brand {
+      font-weight: 700;
+      letter-spacing: 0;
+      white-space: nowrap;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      flex-wrap: wrap;
+      gap: 8px 18px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .nav-links a {
+      padding: 6px 0;
+    }
+
+    .nav-links .phone-link {
+      color: var(--green);
+      font-weight: 700;
+    }
+
+    .section {
+      padding: 96px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-soft {
+      background: var(--light);
+    }
+
+    .container {
+      width: min(var(--max), calc(100% - 40px));
+      margin: 0 auto;
+    }
+
+    .hero {
+      padding: 118px 0 78px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(280px, 0.65fr);
+      gap: 42px;
+      align-items: end;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 18px;
+      color: var(--green);
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 8px;
+      height: 8px;
+      border-radius: 999px;
+      background: var(--green);
+    }
+
+    h1,
+    h2,
+    h3 {
+      margin: 0;
+      letter-spacing: 0;
+      line-height: 1.18;
+    }
+
+    h1 {
+      max-width: 100%;
+      font-size: clamp(40px, 4.4vw, 56px);
+      font-weight: 800;
+      white-space: nowrap;
+    }
+
+    .hero-statement {
+      max-width: 900px;
+      margin-top: 28px;
+      font-size: clamp(24px, 3vw, 42px);
+      line-height: 1.3;
+      font-weight: 760;
+    }
+
+    .lead {
+      max-width: 860px;
+      margin-top: 24px;
+      color: var(--muted);
+      font-size: 18px;
+    }
+
+    .actions {
+      margin-top: 34px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      align-items: center;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      padding: 12px 22px;
+      border-radius: 999px;
+      background: var(--green);
+      color: var(--white);
+      font-weight: 700;
+      border: 1px solid var(--green);
+    }
+
+    .btn-secondary {
+      background: var(--white);
+      color: var(--dark);
+      border-color: var(--border);
+    }
+
+    .info-panel {
+      padding: 28px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background: var(--white);
+      box-shadow: var(--shadow);
+    }
+
+    .info-panel .name {
+      font-size: 22px;
+      font-weight: 760;
+    }
+
+    .info-list {
+      margin-top: 18px;
+      display: grid;
+      gap: 12px;
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    .info-list strong {
+      color: var(--dark);
+      font-weight: 700;
+    }
+
+    .tag-grid {
+      margin-top: 54px;
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .tag {
+      min-height: 72px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 18px 16px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background: var(--white);
+      font-weight: 700;
+    }
+
+    .section-head {
+      max-width: 880px;
+      margin-bottom: 42px;
+    }
+
+    .section-kicker {
+      color: var(--green);
+      font-size: 14px;
+      font-weight: 800;
+      margin-bottom: 12px;
+    }
+
+    h2 {
+      font-size: clamp(30px, 4.5vw, 56px);
+      font-weight: 800;
+    }
+
+    .section-copy {
+      margin-top: 20px;
+      color: var(--muted);
+      font-size: 18px;
+    }
+
+    .grid {
+      display: grid;
+      gap: 18px;
+    }
+
+    .grid-2 {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .grid-3 {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .grid-5 {
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+    }
+
+    .card {
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background: var(--white);
+      padding: 26px;
+    }
+
+    .card h3 {
+      font-size: 22px;
+      font-weight: 780;
+      margin-bottom: 14px;
+    }
+
+    .card p,
+    .card li {
+      color: var(--muted);
+    }
+
+    .accent-card {
+      border-top: 4px solid var(--green);
+    }
+
+    .brand-card {
+      min-height: 112px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      font-size: 22px;
+      font-weight: 780;
+      color: var(--dark);
+      background: var(--white);
+    }
+
+    .note {
+      margin-top: 24px;
+      padding: 18px 20px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      color: var(--muted);
+      background: var(--white);
+      font-size: 15px;
+    }
+
+    .mode-card {
+      padding: 34px;
+    }
+
+    .mode-card h3 {
+      font-size: 28px;
+    }
+
+    .mode-card ul {
+      margin-top: 20px;
+      display: grid;
+      gap: 10px;
+    }
+
+    .mode-card li {
+      position: relative;
+      padding-left: 20px;
+    }
+
+    .mode-card li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 12px;
+      width: 6px;
+      height: 6px;
+      border-radius: 999px;
+      background: var(--green);
+    }
+
+    .dimension {
+      min-height: 190px;
+    }
+
+    .process-grid {
+      display: grid;
+      grid-template-columns: repeat(7, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .step {
+      min-height: 230px;
+      padding: 22px 18px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background: var(--white);
+    }
+
+    .step-number {
+      color: var(--blue);
+      font-size: 14px;
+      font-weight: 800;
+      margin-bottom: 20px;
+    }
+
+    .step h3 {
+      font-size: 19px;
+      margin-bottom: 12px;
+    }
+
+    .step p {
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    .about-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(280px, 0.48fr);
+      gap: 28px;
+      align-items: start;
+    }
+
+    .about-copy {
+      display: grid;
+      gap: 18px;
+      color: var(--muted);
+      font-size: 18px;
+    }
+
+    .identity-tags {
+      display: grid;
+      gap: 10px;
+    }
+
+    .identity-tags span {
+      display: block;
+      padding: 13px 15px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background: var(--white);
+      font-weight: 700;
+    }
+
+    .faq-list {
+      display: grid;
+      gap: 14px;
+    }
+
+    .faq-item {
+      padding: 26px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background: var(--white);
+    }
+
+    .faq-item h3 {
+      font-size: 21px;
+      margin-bottom: 12px;
+    }
+
+    .faq-item p {
+      color: var(--muted);
+    }
+
+    .contact-box {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(270px, 0.42fr);
+      gap: 28px;
+      align-items: center;
+      padding: 42px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background: var(--white);
+      box-shadow: var(--shadow);
+    }
+
+    .contact-lines {
+      display: grid;
+      gap: 12px;
+      color: var(--muted);
+    }
+
+    .contact-lines strong {
+      color: var(--dark);
+    }
+
+    .contact-cta {
+      display: grid;
+      gap: 16px;
+      justify-items: start;
+    }
+
+    .site-footer {
+      padding: 40px 0 92px;
+      color: var(--muted);
+      background: var(--white);
+    }
+
+    .footer-inner {
+      width: min(var(--max), calc(100% - 40px));
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+      font-size: 14px;
+    }
+
+    .footer-inner strong {
+      color: var(--dark);
+    }
+
+    .back-top {
+      color: var(--green);
+      font-weight: 700;
+    }
+
+    .fixed-call {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      z-index: 30;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      padding: 12px 18px;
+      border-radius: 999px;
+      background: var(--dark);
+      color: var(--white);
+      font-weight: 800;
+      box-shadow: 0 12px 34px rgba(33, 33, 33, 0.18);
+    }
+
+    .mobile-call {
+      display: none;
+    }
+
+    .blue-text {
+      color: var(--blue);
+      font-weight: 800;
+    }
+
+    .title-line {
+      display: inline;
+    }
+
+    .hero .eyebrow,
+    .hero h1,
+    .hero-statement,
+    .hero .lead,
+    .hero .actions,
+    .info-panel,
+    .tag-grid {
+      animation: fadeUp 680ms ease both;
+    }
+
+    .hero h1 {
+      animation-delay: 80ms;
+    }
+
+    .hero-statement {
+      animation-delay: 160ms;
+    }
+
+    .hero .lead {
+      animation-delay: 240ms;
+    }
+
+    .hero .actions,
+    .info-panel {
+      animation-delay: 320ms;
+    }
+
+    .tag-grid {
+      animation-delay: 420ms;
+    }
+
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(16px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .hero .eyebrow,
+      .hero h1,
+      .hero-statement,
+      .hero .lead,
+      .hero .actions,
+      .info-panel,
+      .tag-grid {
+        animation: none;
+      }
+    }
+
+    @media (max-width: 1080px) {
+      .hero-layout,
+      .about-layout,
+      .contact-box {
+        grid-template-columns: 1fr;
+      }
+
+      .grid-5,
+      .process-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .grid-3,
+      .tag-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 760px) {
+      body {
+        padding-bottom: 74px;
+      }
+
+      .nav {
+        width: min(100% - 28px, var(--max));
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      .nav-links {
+        justify-content: flex-start;
+        gap: 4px 14px;
+        font-size: 13px;
+      }
+
+      .hero {
+        padding: 74px 0 54px;
+      }
+
+      .section {
+        padding: 66px 0;
+      }
+
+      .container {
+        width: min(100% - 28px, var(--max));
+      }
+
+      h1 {
+        font-size: clamp(23px, 6.2vw, 32px);
+      }
+
+      .hero-statement {
+        font-size: 26px;
+      }
+
+      .lead,
+      .section-copy,
+      .about-copy {
+        font-size: 16px;
+      }
+
+      .grid-2,
+      .grid-3,
+      .grid-5,
+      .tag-grid,
+      .process-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .card,
+      .mode-card,
+      .faq-item,
+      .contact-box,
+      .info-panel {
+        padding: 22px;
+      }
+
+      .step {
+        min-height: 0;
+      }
+
+      .fixed-call {
+        display: none;
+      }
+
+      .mobile-call {
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        z-index: 40;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 12px 16px;
+        background: var(--white);
+        border-top: 1px solid var(--border);
+      }
+
+      .mobile-call a {
+        width: 100%;
+        max-width: 520px;
+      }
+
+      .site-footer {
+        padding-bottom: 40px;
+      }
+    }
+  </style>
+</head>
+<body id="top">
+  <!-- 后续可修改位置：公司名称 = 揭阳市朋锋新能源有限公司；页面简称 = 朋锋新能源 -->
+  <header class="site-header">
+    <nav class="nav" aria-label="主导航">
+      <a class="brand" href="#top">朋锋新能源</a>
+      <div class="nav-links">
+        <a href="#strength">公司实力</a>
+        <a href="#brands">品牌资源</a>
+        <a href="#modes">合作模式</a>
+        <a href="#judgement">专业判断</a>
+        <a href="#process">项目流程</a>
+        <a href="#about">关于我</a>
+        <!-- 后续可修改位置：电话 = 19103091680 -->
+        <a class="phone-link" href="tel:19103091680">电话咨询</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container">
+        <div class="hero-layout">
+          <div>
+            <div class="eyebrow">多品牌分布式光伏项目服务商</div>
+            <h1 id="hero-title"><span class="title-line">揭阳市朋锋新能源</span><span class="title-line">有限公司</span></h1>
+            <p class="hero-statement">不是简单安装光伏，而是为每一个屋顶判断更合适的项目方案</p>
+            <p class="lead">专注户用屋顶、工商业屋顶、厂房园区等分布式光伏项目服务，整合创维光伏、TCL光伏、海尔光伏、美的光伏、华夏光伏、阳光新能源等品牌资源，围绕屋顶条件、合作模式、品牌方案、施工流程和长期运维，为客户提供清晰、稳妥、可落地的项目沟通服务。</p>
+            <div class="actions">
+              <a class="btn" href="tel:19103091680">电话咨询项目</a>
+              <a class="btn btn-secondary" href="tel:19103091680">19103091680</a>
+            </div>
+          </div>
+          <aside class="info-panel" aria-label="项目服务顾问信息">
+            <!-- 后续可修改位置：个人姓名 = 吴增昊 -->
+            <p class="name">吴增昊｜项目服务顾问</p>
+            <div class="info-list">
+              <p><strong>电话：</strong>19103091680</p>
+              <p><strong>服务方向：</strong>屋顶租赁模式 / 户主自投模式 / 多品牌方案匹配</p>
+              <p><strong>服务重点：</strong>现场勘察、条件判断、流程沟通、长期运维建议</p>
+            </div>
+          </aside>
+        </div>
+        <div class="tag-grid" aria-label="核心服务标签">
+          <div class="tag">多品牌资源</div>
+          <div class="tag">两种合作模式</div>
+          <div class="tag">现场勘察评估</div>
+          <div class="tag">项目流程协助</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="strength">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">公司实力</p>
+          <h2>公司实力，不只体现在品牌多，更体现在项目判断能力</h2>
+          <p class="section-copy">光伏项目不是简单把组件装上屋顶，而是要综合判断屋顶面积、朝向、遮挡、结构条件、合作模式、品牌政策、收益逻辑、并网流程和后续运维。朋锋新能源依托多品牌资源和本地化服务能力，为不同客户提供更灵活、更清晰的分布式光伏项目选择。</p>
+        </div>
+        <div class="grid grid-5">
+          <article class="card accent-card">
+            <h3>多品牌代理资源</h3>
+            <p>整合多个主流光伏品牌方案，不局限单一品牌，协助客户根据屋顶条件和合作模式进行选择。</p>
+          </article>
+          <article class="card accent-card">
+            <h3>两种合作模式</h3>
+            <p>支持屋顶租赁模式与户主自投模式，满足不同客户对投入、收益和参与方式的需求。</p>
+          </article>
+          <article class="card accent-card">
+            <h3>项目条件判断</h3>
+            <p>重点关注屋顶面积、朝向、遮挡、结构、荷载、用电场景等关键条件，先判断项目是否适合。</p>
+          </article>
+          <article class="card accent-card">
+            <h3>流程协助能力</h3>
+            <p>围绕咨询、勘察、方案、合同、施工、并网、运维等环节，帮助客户理解每一个流程节点。</p>
+          </article>
+          <article class="card accent-card">
+            <h3>长期运维意识</h3>
+            <p>不只关注前期安装，也关注后续发电表现、安全使用、日常维护和长期稳定运行。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="brands">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">品牌资源</p>
+          <h2>多品牌代理资源，匹配不同项目需求</h2>
+          <p class="section-copy">不同屋顶条件、不同合作模式、不同客户需求，适合的品牌方案也可能不同。朋锋新能源整合多家主流光伏品牌资源，协助客户进行更清晰的方案选择。</p>
+        </div>
+        <div class="grid grid-3">
+          <div class="card brand-card">创维光伏</div>
+          <div class="card brand-card">TCL光伏</div>
+          <div class="card brand-card">海尔光伏</div>
+          <div class="card brand-card">美的光伏</div>
+          <div class="card brand-card">华夏光伏</div>
+          <div class="card brand-card">阳光新能源</div>
+        </div>
+        <p class="note">品牌政策、合作条件、项目方案以实际沟通、品牌方政策及正式合同为准。</p>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="modes">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">合作模式</p>
+          <h2>两种合作模式，适配不同客户的参与方式</h2>
+        </div>
+        <div class="grid grid-2">
+          <article class="card mode-card">
+            <h3>屋顶租赁模式</h3>
+            <p>适合希望盘活闲置屋顶、但不想自行投资设备的户主。项目方会根据屋顶条件进行勘察评估、方案沟通、建设落地与后续运维，户主按合同约定获得屋顶租赁相关收益。</p>
+            <ul aria-label="屋顶租赁模式适合人群">
+              <li>有闲置屋顶资源</li>
+              <li>不想自行投资设备</li>
+              <li>希望降低参与门槛</li>
+              <li>关注长期稳定合作</li>
+              <li>希望流程有人协助沟通</li>
+            </ul>
+          </article>
+          <article class="card mode-card">
+            <h3>户主自投模式</h3>
+            <p>适合有投资意愿、希望自己持有项目收益的户主。根据屋顶条件、用电情况、投资预算和品牌方案，协助客户了解装机方案、项目流程、并网事项和后续运维建议。</p>
+            <ul aria-label="户主自投模式适合人群">
+              <li>希望自投自用</li>
+              <li>关注长期发电收益</li>
+              <li>有合适屋顶资源</li>
+              <li>愿意参与项目投资</li>
+              <li>希望掌握项目主动权</li>
+            </ul>
+          </article>
+        </div>
+        <p class="note">具体合作方式、收益测算、项目条件与合同条款，以现场勘察、品牌政策及正式合同为准。</p>
+      </div>
+    </section>
+
+    <section class="section" id="judgement">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">专业判断</p>
+          <h2>专业不是把项目说得多好，而是先判断项目是否适合</h2>
+          <p class="section-copy">在沟通光伏项目时，我会先从实际条件出发，而不是直接给结论。屋顶是否适合、适合哪种模式、适合哪个品牌方案、后期流程是否清晰，这些都需要逐项判断。</p>
+        </div>
+        <div class="grid grid-3">
+          <article class="card dimension">
+            <h3>屋顶条件</h3>
+            <p>关注面积、朝向、遮挡、结构、可施工空间等基础条件。</p>
+          </article>
+          <article class="card dimension">
+            <h3>合作模式</h3>
+            <p>判断更适合屋顶租赁模式，还是户主自投模式。</p>
+          </article>
+          <article class="card dimension">
+            <h3>品牌方案</h3>
+            <p>结合项目条件和客户需求，沟通不同品牌方案的适配性。</p>
+          </article>
+          <article class="card dimension">
+            <h3>流程节点</h3>
+            <p>帮助客户了解勘察、合同、施工、并网、运维等关键环节。</p>
+          </article>
+          <article class="card dimension">
+            <h3>长期表现</h3>
+            <p>关注发电效率、安全使用、维护便利性和长期稳定性。</p>
+          </article>
+          <article class="card dimension">
+            <h3>风险边界</h3>
+            <p>不夸大收益，不做固定承诺，重要事项以正式合同和实际项目条件为准。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="process">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">项目服务流程</p>
+          <h2>从前期沟通到项目落地，流程清晰可追踪</h2>
+        </div>
+        <div class="process-grid">
+          <article class="step">
+            <p class="step-number">01</p>
+            <h3>初步咨询</h3>
+            <p>了解屋顶位置、面积、用途、客户意向和合作模式。</p>
+          </article>
+          <article class="step">
+            <p class="step-number">02</p>
+            <h3>现场勘察</h3>
+            <p>查看屋顶面积、朝向、遮挡、结构、用电场景等关键条件。</p>
+          </article>
+          <article class="step">
+            <p class="step-number">03</p>
+            <h3>模式判断</h3>
+            <p>根据客户意愿和项目条件，沟通屋顶租赁模式或户主自投模式。</p>
+          </article>
+          <article class="step">
+            <p class="step-number">04</p>
+            <h3>品牌与方案匹配</h3>
+            <p>结合客户需求和屋顶条件，沟通合适的品牌资源和项目方案。</p>
+          </article>
+          <article class="step">
+            <p class="step-number">05</p>
+            <h3>合同与资料沟通</h3>
+            <p>协助客户了解合同条款、资料准备和项目流程节点。</p>
+          </article>
+          <article class="step">
+            <p class="step-number">06</p>
+            <h3>施工与并网协助</h3>
+            <p>围绕施工安排、设备安装、并网流程等事项进行沟通协助。</p>
+          </article>
+          <article class="step">
+            <p class="step-number">07</p>
+            <h3>后续运维建议</h3>
+            <p>关注发电效率、安全使用、日常维护和长期项目表现。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">关于吴增昊</p>
+          <h2>项目沟通，不只是讲产品，更要讲清楚判断逻辑</h2>
+        </div>
+        <div class="about-layout">
+          <div class="about-copy">
+            <p>我是吴增昊，来自揭阳市朋锋新能源有限公司，负责分布式光伏项目的前期沟通、现场条件了解、合作模式说明、品牌方案对接与项目服务沟通。</p>
+            <p>在项目服务中，我关注的不只是客户能不能装光伏，更关注屋顶条件是否适合、合作模式是否匹配、品牌方案是否清晰、项目流程是否规范，以及后续使用和运维是否可靠。</p>
+            <p>我希望用更清晰、更专业、更容易理解的方式，把光伏项目的模式、流程、注意事项和判断逻辑讲明白，让客户在合作前就能建立基本判断，而不是盲目选择。</p>
+          </div>
+          <aside class="identity-tags" aria-label="身份标签">
+            <span>揭阳市朋锋新能源有限公司</span>
+            <span>项目服务顾问</span>
+            <span>分布式光伏项目沟通</span>
+            <span>多品牌方案服务</span>
+            <span>屋顶租赁 / 户主自投模式沟通</span>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="faq">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">常见问题</p>
+          <h2>客户常关心的问题</h2>
+        </div>
+        <div class="faq-list">
+          <article class="faq-item">
+            <h3>我的屋顶适合做光伏吗？</h3>
+            <p>需要结合屋顶面积、朝向、遮挡、结构、周边环境和当地政策等因素综合判断，建议先进行现场条件了解。</p>
+          </article>
+          <article class="faq-item">
+            <h3>屋顶租赁和户主自投有什么区别？</h3>
+            <p>屋顶租赁模式更适合不想自行投资设备的户主；户主自投模式更适合有投资意愿、希望自己持有项目收益的客户。具体适合哪种模式，需要结合屋顶条件和客户需求判断。</p>
+          </article>
+          <article class="faq-item">
+            <h3>品牌方案怎么选？</h3>
+            <p>不同品牌在政策、方案、服务细节上可能不同，朋锋新能源会根据项目条件和客户需求协助沟通匹配。</p>
+          </article>
+          <article class="faq-item">
+            <h3>收益是否可以固定承诺？</h3>
+            <p>光伏项目收益会受屋顶条件、装机容量、发电情况、政策、合同模式等多种因素影响，不能简单承诺固定结果，具体以测算、合同和实际运行情况为准。</p>
+          </article>
+          <article class="faq-item">
+            <h3>后期维护怎么办？</h3>
+            <p>项目落地后需要关注设备运行、发电表现、安全使用和日常维护，具体运维方式以品牌政策和项目合同为准。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-box">
+          <div>
+            <p class="section-kicker">电话咨询</p>
+            <h2>需要判断屋顶是否适合做光伏？</h2>
+            <p class="section-copy">欢迎联系揭阳市朋锋新能源有限公司。可沟通屋顶租赁模式、户主自投模式、现场勘察、品牌方案匹配、项目流程等相关事项。</p>
+          </div>
+          <div class="contact-cta">
+            <div class="contact-lines">
+              <p><strong>联系人：</strong>吴增昊</p>
+              <p><strong>电话：</strong><span class="blue-text">19103091680</span></p>
+              <p><strong>工作时间：</strong>周一至周日 9:00-20:00</p>
+            </div>
+            <a class="btn" href="tel:19103091680">立即电话咨询</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p><strong>揭阳市朋锋新能源有限公司</strong></p>
+      <p>© 2026 吴增昊 版权所有</p>
+      <a class="back-top" href="#top">返回顶部</a>
+    </div>
+  </footer>
+
+  <a class="fixed-call" href="tel:19103091680" aria-label="电话咨询 19103091680">电话咨询</a>
+  <div class="mobile-call">
+    <a class="btn" href="tel:19103091680">电话咨询项目：19103091680</a>
+  </div>
+</body>
+</html>
